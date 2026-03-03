@@ -541,10 +541,7 @@ export default function BeatSync() {
   };
 
   return (
-    <div style={S.app}>
-      <div style={S.title}>BEAT SYNC</div>
-      <div style={S.subtitle}>Video × Audio Tempo Lock</div>
-
+    <div style={{ width: "100%", display: "flex", flexDirection: "column", alignItems: "center" }}>
       {error && <div style={S.error}>{error}</div>}
 
       <div style={S.grid}>
@@ -774,3 +771,5 @@ export default function BeatSync() {
     </div>
   );
 }
+
+export { BeatDetector };
